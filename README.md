@@ -1,6 +1,9 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Full-stack projects (Spring Boot + React + MongoDB)<br>Personal portfolio & web design experiments<br>University projects and personal web development projects<br>🎓 Undergraduate at SLIIT<br>💬 Ask me about<br>Java, university life at SLIIT, beginner programming, and tech learning resources<br>⚡ Fun fact<br> 23 | SLIIT Undergrad | Exploring fintech & digital products<br>📍 Sri Lanka<br>
+<img align="right" width="400" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true"/>
 
+
+# 💫 About Me:
+
+🔭 I’m currently working on<br>Full-stack projects (Spring Boot + React + MongoDB)<br>Personal portfolio & web design experiments<br>University projects and personal web development projects<br>🎓 Undergraduate at SLIIT<br>💬 Ask me about<br>Java, university life at SLIIT, beginner programming, and tech learning resources<br>⚡ Fun fact<br> 23 | SLIIT Undergrad | Exploring fintech & digital products<br>📍 Sri Lanka<br>
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/chamil.dunidu) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_duni.du) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hdchamildunidu@gmail.com) 
