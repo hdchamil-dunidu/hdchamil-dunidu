@@ -1,4 +1,4 @@
-<img align="right" width="400" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true"/>
+<img align="right" width="340" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true"/>
 
 
 # 💫 About Me:
